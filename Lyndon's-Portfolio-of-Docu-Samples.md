@@ -15,3 +15,9 @@ Here is my documentation.
 ![schema sample image](https://github.com/lyndontuala/user-assistance-lyndon/blob/main/Copy%20of%20banking%20dummy%20data.drawio%20(2).png)
 
 [lyndontuala@gmail.com](mailto:lyndontuala@gmail.com)
+
+<div align="left">
+    <a href="https://www.youtube.com/watch?v=Z-vZuBX0Cmk">
+        <img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg" style="width:100%;">
+    </a>
+</div>
